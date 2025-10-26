@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <title>week challenge</title>
+  <style>
+    body{
+      margin: 0;
+      padding: 0;
+      background-color:rgb(211, 214, 222);
+     
+    }
+    :root{
+      --primaryColor:#004838;
+      --SecondaryColor:#E2FB6C;
+      --bgColor:#EBEDE8;
+    }
+    .header{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+   
+
+    }
+    
+    .logo h1{
+      margin-left: 100px;
+      color: var(--primaryColor);
+     
+    }
+    .logo img{
+      width: 110px;
+      height: 110px;
+      margin-left: 100px;
+    }
+    .links ul{
+      display: flex;
+      gap: 20px;
+      list-style-type: none;
+    }
+    .links ul li a {
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+      color: #061310;
+
+    }
+    .btns{
+      margin-right: 50px;
+      display: flex;
+      gap: 30px;
+    }
+    .login{
+      color: #333;
+      border: 2px solid rgb(2, 69, 2);
+      padding: 12px 32px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 400;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s ease;
+      
+    }
+    .sign{
+      background-color: rgb(2, 69, 2);
+      color: white;
+      padding: 12px 32px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 400;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s ease;
+
+    }
+    .hero{
+      width:90%;
+      margin: 50px auto;
+      padding: 1rem;
+      display: flex;
+      justify-content:space-around; 
+      gap: 100px;
+      
+    }
+    .text-hero{
+      width: 30%;
+    }
+    .text-hero h2{
+      margin-bottom: 0;
+      margin-bottom: 10px;
+      font-size: 2.7rem;
+      color: #073127;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    
+    .text-hero h4{
+      font-size: 2.3rem;
+      margin-top: 0;
+      margin-bottom: 0;
+      color: #073127;
+     
+    }
+    .text-hero p{
+      font-size: 14px;
+      margin-top: 10px;
+      margin-bottom: 50px;
+      
+    }
+   
+    .email-form {
+      position: relative; 
+      width: 300px; 
+    }
+
+    .email-form input {
+      width: 55%;
+      padding: 12px 120px 12px 15px; 
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+     
+    }
+
+    .email-form .get-started {
+      position: absolute;
+      right: 5px; 
+      top: 50%;
+      transform: translateY(-50%);
+      padding: 10px 18px;
+      background-color: rgb(2, 69, 2);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .email-form .get-started:hover {
+      opacity: 0.9;
+    }
+    .people{
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+      gap: 20px;
+    }
+    .people p{
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+
+    .right-part{
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        margin-top: 10px;
+        }
+    .card{
+        width: 350px;
+        height: 400px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 2px 5px 5px rgba(0,0,0, 0.2);
+        
+    }
+      .top-text{
+      background-color: rgb(246, 246, 246);
+      border-radius: 10px;
+      padding: 10px;
+      }
+    .top-text{
+      display: flex;
+      gap: 20px;
+      align-items: center;
+   
+    }
+    .top-text i{
+      font-size: 20px;
+      background-color: #004838;
+      color: white;
+      padding: 10px;
+      border-radius: 10px;
+      margin-left: 10px;
+    }
+
+    .top-texts h2,p{
+      margin-top: 0;
+      font-size: 18px;
+    }
+    .top-texts p{
+      font-size: 14px;
+    }
+    .top-text2{
+      background-color: white;
+      margin: 10px;
+      display: flex;
+      flex-direction: column;
+      padding: 10px;
+      border-radius: 10px;
+      margin-left: 10px;
+      
+    }
+    .top-text2 p,h2{
+      margin-bottom: 0;
+      margin-top: 0;
+      margin-top: 10px;
+    }
+    .top-text3{
+      background-color: white;
+      border: 2px solid rgb(31, 83, 31);
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      margin: 10px;
+    
+    }
+    .top-text-3{
+      display: flex;
+      gap: 15px;
+    } 
+    .top-text3 input{
+      border: 1px solid cadetblue;
+    }
+    .pay{
+      background-color: #004838;
+      width: 93%;
+      margin-left: 10px;
+      margin-right: 10px;
+      color: white;
+      border: none;
+      padding: 10px;
+      font-size: 18px;
+      margin-top: 20px;
+    } 
+    .side-part{
+      background-color:#004838;
+      padding: 10px;
+      border-radius: 10px;
+      width: 160px;
+      height: 200px;
+      position: absolute;
+      right: 60px;
+      top:120px;
+      color: white;
+      margin-top: 30px;
+     
+
+      
+    }
+    .side-part p{
+      margin-bottom: 0;
+      margin-bottom: 5px;
+    }
+    .side-part-button{
+      background-color: black;
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      border-radius: 10px;
+      margin-top: 115px;
+      width: 95%;
+      margin-left: -10px;
+     
+    }
+    .future-payment{
+      background-color: rgb(231, 233, 234);
+      width: 80%;
+      margin: auto;
+      padding: 20px; 
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+      border-radius: 8px; 
+      margin-bottom: 20px;
+    }
+    .cards{
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      row-gap: 40px;
+      
+      
+    }
+    .crd1{
+      grid-column: 1/3;
+      grid-row: 1/2;
+    }
+    .card1 h4{
+      font-size: 16px;
+      margin-top: 15px;
+      margin-bottom: 0;
+      margin-bottom: 10px;
+      color: #004838;
+    }
+    .card1 h2{
+      font-size: 2rem;
+      width: 60%;
+    }
+    .card1 p{
+      font-size: 12px;
+      color: gray;
+      margin-top: 0;
+      width: 90%;
+
+     
+    }
+    .card1 i{
+      color: #004838;
+      font-size: 30px;
+    }
+    .why-us{
+      width: 80%;
+      margin:auto;
+      margin-bottom: 100px;
+      margin-top: 100px;
+     
+    }
+    .why-us .why-us-p, .why-us-h2{
+      text-align: center;
+      margin-top: 0;
+     
+
+    } 
+    .why-us-p{
+      margin-bottom: 0;
+      margin-bottom: 10px;
+      color: #004838;
+    }
+    .why-us-h2{
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+    .div-sec{
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+     
+    }
+     .cardOne {
+      text-align: left;
+      background-color:#EBEDE8;
+      padding: 20px;
+      width: 220px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+    .cardOne h2{
+      margin-bottom: 15px;
+    }
+    
+  
+    .right{
+      background-color:#EBEDE8;
+      width: 500px;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    .right h2{
+      margin-bottom: 10px;
+      font-weight: bold;
+      font-size: 2rem;
+    }
+    .right p{
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+    
+    .sumarry img{
+      width: 470px;
+      height:260px;
+      margin-top: 20px;
+      border-radius: 20px;
+      margin-left: 10px;
+
+    }
+    .cardOne img{
+      width: 130px;
+      height: 130px;
+    }
+
+
+
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">
+      <img src="https://media.discordapp.net/attachments/1393550039577530428/1431203240753762375/logo.png?ex=68fc8f63&is=68fb3de3&hm=868cb9d3bebcd91e6dfc1152d6ce8ebd38340c5d7d0b253c44dafabde7ac5f40&=&format=webp&quality=lossless&width=614&height=614" alt="">
+    </div>
+    <div class="links">
+       <ul>
+        <li><a href="">Procdus</a></li>
+        <li><a href="">Customers</a></li>
+        <li><a href="">Pricing</a></li>
+        <li><a href="">Learn</a></li>
+       </ul>
+    </div>
+
+    <div class="btns">
+      <button class="login">Loging</button>
+      <button class="sign">Sign Up</button>
+    </div>
+
+    
+    
+
+  </div>
+   <div class="hero">
+    <div class="text-hero">
+      <h2>Get Paid early</h2>
+      <h4>Save automatically all your pay</h4>
+      <p>supports small businesses with simple invoicing powerful integrations and cash flow management tools</p>
+      <form class="email-form">
+        <input type="text" placeholder="Your business email">
+        <button class="get-started">Get started</button>
+      </form>
+
+      <div class="people">
+        <p>Klarna</p>
+        <p>CoinBase</p>
+        <p>Instacart</p>
+      </div>
+    </div>
+    <!-- 2 -->
+  <div class="right-part">
+    <div class="card">
+      <div class="top">
+        <div class="top-text">
+           <i class="fa-solid fa-location-dot"></i>
+           <div class="top-texts">
+             <h2>Dipa Inhouse</h2>
+            <p>dipainhouse@gmail.com</p>
+
+           </div>
+         
+        </div>
+        <!-- 2 -->
+        <div class="top-text2">
+            <p>invoice</p>
+            <h2>1,856,508</h2>
+            <p>oct 22 2025</p>
+        </div>
+
+        <!-- 3 -->
+         <div class="top-text3">
+           <div class="top-text-3">
+            <i class="fa-regular fa-credit-card"></i>
+            credit cards
+          </div>
+          <input type="radio">
+         </div>
+         <!-- 4 -->
+
+        <div class="top-text3">
+           <div class="top-text-3">
+            <i class="fa-solid fa-building-columns"></i>
+            Bank account
+           </div>
+             <input type="radio">
+        </div>
+
+         <button class="pay">Pay</button>
+      </div>
+    </div>
+    </div>
+    <div class="side-part">
+      <p>credi card</p>
+       <P>234 **** ****</P>
+
+       <div class="side-part-button">
+        <p>Visa</p>
+        <i class="fa-solid fa-wifi"></i>
+       </div>
+    </div>
+
+   </div>
+
+   <div class="future-payment">
+    <div class="cards">
+      <div class="card1 crd1">
+        <h4>Future Payment</h4>
+        <h2>Experience that grows with  your scale</h2>
+      </div>
+       <div class="card1">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          eligendi consectetur  cupiditate nostrum.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          eligendi consectetur  cupiditate nostrum. </p>
+      </div>
+
+      <div class="card1">
+        <i class="fa-solid fa-truck"></i>
+        <h4>Free transfer</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, ducimus. Lorem ipsum dolor 
+          eligendi consectetur  cupiditate nostrum.</p>
+      </div>
+       <div class="card1">
+        <i class="fa-solid fa-house"></i>
+        <h4>Free transfer</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, ducimus. Lorem ipsum dolor
+          eligendi consectetur  cupiditate nostrum.</p>
+      </div>
+       <div class="card1">
+        <i class="fa-solid fa-shield"></i>
+        <h4>Free transfer</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, ducimus. Lorem ipsum dolor 
+          eligendi consectetur  cupiditate nostrum.</p>
+      </div>
+
+
+    </div>
+   </div>
+
+   <!-- 3 -->
+
+   <div class="why-us">
+        <p class="why-us-p">Why us</p>
+        <h2 class="why-us-h2">Why They Prefer Finpay</h2>
+      <div class="div-sec">
+        <div class="left">
+          <div class="cardOne">
+            <div class="card-text">
+           <h2>3K+</h2>
+            <p>Bussinesses already running on finpay</p>
+          </div>
+          </div>
+            <!-- 2 -->
+          <div class="cardOne">
+          <div class="card-text">
+           <p>Instance withdraw your funds at any time</p>
+            <img src="https://media.discordapp.net/attachments/1393550039577530428/1431203239860109322/card.png?ex=68fde0e2&is=68fc8f62&hm=f5ffdd60fbf7549a8942b1ed5c5beaa8af1309a4fad7903db9f596a188f1396d&=&format=webp&quality=lossless&width=921&height=614" alt="">
+          </div>
+          </div>
+        </div>
+        <!-- 2 -->
+
+        <div class="right">
+          <h2>No Asset Volatility</h2>
+          <p>Generate returns on your cash reserves without making any investments</p>
+          <div class="sumarry">
+            <img src="https://media.discordapp.net/attachments/1393550039577530428/1431203241181450240/summury.png?ex=68fde0e3&is=68fc8f63&hm=71ef9702e17fcee70c425b003faf5a4b339f3ac40fde9c447d744bd929346797&=&format=webp&quality=lossless&width=1073&height=614" alt="">
+          </div>
+        </div>
+    </div>
+   </div>
+</body>
+</html>
